@@ -1,7 +1,7 @@
 ## Henrique Jales Teixeira | Matricula: 20250019376 | Algoritmo escolhido: Dijkstra.
 # Algoritmo-Dijkstra
 
-Terceira avaliação de  Estrutura de Dados I (2026.2). Implementação do algoritmo de Dijkstra em C, com o grafo organizado como um TAD (tipo abstrato de dados) e um exemplo de fretes entre cidades brasileiras.
+Terceira avaliação de  Estrutura de Dados (2026.2). Implementação do algoritmo de Dijkstra em C, com o grafo organizado como um TAD (tipo abstrato de dados) e um exemplo de fretes entre cidades brasileiras.
 
 ## O que o programa faz
 
