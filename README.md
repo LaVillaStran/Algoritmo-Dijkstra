@@ -117,4 +117,4 @@ O `main.c` também compara os custos e predecessores obtidos com os valores calc
 
 
 ## Link do vídeo:
-[video](https://youtu.be/TJ2BQwGaKYY)
+[video](https://youtu.be/WhRXlowIic4)
