@@ -96,14 +96,14 @@ o `enum` de cidades, `cidades[]` e os vetores `custos_esperados` e `pais_esperad
 ### Saída esperada
 
 ```
-Fretes a partir de Belém (em milhares de reais)
+Fretes a partir de Belem (em milhares de reais)
 0 | Belem
 3 | Belem -> Palmas -> Brasilia
 1 | Belem -> Palmas
 4 | Belem -> Palmas -> Brasilia -> Goiania
 7 | Belem -> Palmas -> Brasilia -> Goiania -> Sao Paulo
 
-Frete mínimo até Sao Paulo: R$ 7.000
+Frete minimo ate Sao Paulo: R$ 7.000
 ```
 
 O `main.c` também compara os custos e predecessores obtidos com os valores calculados à mão. Se houver divergência, imprime uma mensagem em `stderr` e termina com código de erro. Em caso de sucesso, o código de saída é `0`.
