@@ -73,6 +73,26 @@ gcc -std=c11 -Wall -Wextra main.c dijkstra.c -o dijkstra
 ./dijkstra          # no Windows (PowerShell): .\dijkstra.exe
 ```
 
+## Formato da entrada
+
+O grafo é informado no código, no vetor `trechos` do `main.c`.
+Cada linha é `{vértice_a, vértice_b, peso}`; os vértices são numerados
+de 0 a N-1 e os pesos são inteiros não negativos. O grafo é não direcionado.
+
+Exemplo (o usado no vídeo):
+
+    const int trechos[][3] = {
+        {BELEM, BRASILIA, 4},   /* 0 - 1, peso 4 */
+        {BELEM, PALMAS, 1},     /* 0 - 2, peso 1 */
+        {PALMAS, BRASILIA, 2},  /* 2 - 1, peso 2 */
+        {BRASILIA, GOIANIA, 1}, /* 1 - 3, peso 1 */
+        {PALMAS, GOIANIA, 5},   /* 2 - 3, peso 5 */
+        {GOIANIA, SAO_PAULO, 3} /* 3 - 4, peso 3 */
+    };
+
+A origem é `BELEM` (vértice 0). Para usar outro grafo, altere `trechos`,
+o `enum` de cidades, `cidades[]` e os vetores `custos_esperados` e `pais_esperados`.
+
 ### Saída esperada
 
 ```
