@@ -114,3 +114,7 @@ O `main.c` também compara os custos e predecessores obtidos com os valores calc
 - Os pesos são inteiros não negativos; os custos acumulados usam `long long`.
 - Cidades inalcançáveis ficam com `dist = INF` e `pai = -1`.
 - Os nomes das cidades no `main.c` não têm acento (exceto no cabeçalho) para evitar problemas de codificação no terminal do Windows.
+
+
+## Link do vídeo:
+video[https://youtu.be/TJ2BQwGaKYY]
